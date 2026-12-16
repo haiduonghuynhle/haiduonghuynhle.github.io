@@ -1,0 +1,68 @@
+title: "Huynh Le Hai Duong"
+description: "AI and computer vision researcher working on UAV navigation, visual localization, and reliable autonomous systems."
+url: "https://haiduonghuynhle.github.io"
+baseurl: ""
+lang: en
+timezone: Asia/Ho_Chi_Minh
+repository: haiduonghuynhle/haiduonghuynhle.github.io
+author:
+  name: "Huynh Le Hai Duong"
+  role: "AI Researcher · BSc Computer Science"
+  affiliation: "University of Science, VNU-HCM"
+  department: "Faculty of Information Technology"
+  email_display: "hlhduong22 AT clc.fitus.edu.vn"
+  avatar: /assets/img/avatar.jpg
+  avatar_alt: "HD initials — [TODO: replace with a portrait of Huynh Le Hai Duong]"
+
+# Empty URLs render as labeled placeholders, never broken anchors.
+# Add your real PDF, then change available to true.
+social:
+  - label: CV
+    url: /assets/pdf/cv.pdf
+    available: false
+  - label: Google Scholar
+    url: "" # [TODO: Google Scholar profile URL]
+  - label: ORCID
+    url: "" # [TODO: ORCID profile URL]
+  - label: GitHub
+    url: https://github.com/haiduonghuynhle
+  - label: LinkedIn
+    url: "" # [TODO: LinkedIn profile URL]
+  - label: OpenReview
+    url: "" # [TODO: OpenReview profile URL]
+
+navigation:
+  - title: Home
+    url: /
+  - title: Publications
+    url: /publications/
+  - title: Projects
+    url: /projects/
+  - title: Awards
+    url: /awards/
+  - title: Service
+    url: /service/
+
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  input: GFM
+  hard_wrap: false
+permalink: pretty
+plugins: []
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules
+  - scripts
+  - .bundle
+  - .jekyll-cache
+  - .sass-cache
+  - .gitignore

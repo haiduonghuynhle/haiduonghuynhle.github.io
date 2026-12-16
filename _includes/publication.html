@@ -1,0 +1,20 @@
+{% assign publication = include.publication %}
+<article class="publication">
+  <h3 class="publication-title">{{ publication.title | escape }}</h3>
+  <p class="publication-authors">{% for author in publication.authors %}{% if author == site.author.name %}<strong>{{ author | escape }}</strong>{% else %}{{ author | escape }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
+  <p class="publication-venue"><em>{{ publication.venue | escape }}</em>, {{ publication.year | escape }}{% if publication.status and publication.status != empty %} <span class="badge">{{ publication.status | escape }}</span>{% endif %}</p>
+  <div class="publication-actions">
+    {% if publication.paper and publication.paper != empty %}<a href="{{ publication.paper | relative_url }}">[Paper]</a>{% endif %}
+    {% if publication.code and publication.code != empty %}<a href="{{ publication.code | relative_url }}">[Code]</a>{% endif %}
+    {% if publication.project and publication.project != empty %}<a href="{{ publication.project | relative_url }}">[Project]</a>{% endif %}
+    {% if publication.bibtex and publication.bibtex != empty %}
+    <details class="bibtex">
+      <summary>[BibTeX]</summary>
+      <div class="bibtex-content">
+        <p class="metadata">Select the text below to copy this citation.</p>
+        <pre tabindex="0" aria-label="BibTeX citation for {{ publication.title | escape }}"><code>{{ publication.bibtex | strip | escape }}</code></pre>
+      </div>
+    </details>
+    {% endif %}
+  </div>
+</article>

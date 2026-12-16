@@ -1,0 +1,21 @@
+# Replace this visible example with verified publication metadata.
+# Years must be integers. Entries within each year retain their order here.
+# Empty action URLs are omitted; local paths and HTTPS URLs are supported.
+- title: "[TODO: exact title of your UAV visual localization and integrity paper]"
+  authors:
+    - Huynh Le Hai Duong
+    - "[TODO: co-authors in publication order]"
+  venue: "[TODO: full conference or journal name]"
+  year: 2027
+  status: "[TODO: confirm publication status]"
+  selected: true
+  paper: "" # [TODO: public paper URL or /assets/pdf/paper.pdf]
+  code: "" # [TODO: public code repository URL]
+  project: "" # [TODO: project page URL]
+  bibtex: |
+    @inproceedings{TODO_replace_citation_key,
+      author    = {Huynh Le Hai Duong and TODO: complete author list},
+      title     = {TODO: exact publication title},
+      booktitle = {TODO: official proceedings title},
+      year      = {2027}
+    }
